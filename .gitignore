@@ -1,0 +1,44 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.ipynb_checkpoints/
+
+# --- Node / frontend ---
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# --- Environment / secrets ---
+.env
+backend/.env
+*.pem
+*.key
+
+# --- ML artifacts (regenerate locally; don't commit large binaries) ---
+ml/experiments/*.joblib
+ml/experiments/*.json
+!ml/experiments/.gitkeep
+mlflow/mlruns/
+mlflow/mlartifacts/
+
+# --- Data (regenerate via scripts; real datasets are large + licensed) ---
+datasets/raw/*
+!datasets/raw/.gitkeep
+datasets/processed/*.csv
+datasets/processed/*.parquet
+!datasets/processed/.gitkeep
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# --- Docker ---
+docker/volumes/
